@@ -1,9 +1,16 @@
-data/
-.ipynb_checkpoints/
-.DS_Store
-__pycache__/
+# Environment variables & secrets (NEVER commit real keys)
+.env
+.env.*
+*.env
+!.env.example
 
+# Data & virtual environment
+data/
 .venv/
+
+# Python & Jupyter caches
 __pycache__/
 .ipynb_checkpoints/
+
+# macOS
 .DS_Store
